@@ -1,3 +1,6 @@
+<img width="848" height="681" alt="Screenshot 2026-11-27 154638" src="https://github.com/user-attachments/assets/3ac0dfab-8203-475f-a7f6-5566aa709483" />
+
+
 # Quiz_game
 interactive quiz game created with HTML, CSS and Vanillla JavaScript
 
